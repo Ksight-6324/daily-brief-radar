@@ -12,6 +12,20 @@ class SchedulerTest(StoreCase):
         super().setUp()
         self.delivery = Delivery(self.store, "https://brief.example.com", "Brief <brief@example.com>")
 
+    def test_pause_file_stops_generation_and_queueing_even_inside_the_release_window(self):
+        self.subscriber()
+        morning = datetime(2026, 11, 15, 0, tzinfo=timezone.utc)
+        self.store.freeze_issue("2026-11-15", SECTIONS, morning, edition="morning")
+        (self.store.path.parent / "PAUSED").touch()
+        with patch("subscription.scheduler.subprocess.run") as generation:
+            self.assertEqual(schedule_once(self.store, self.delivery, morning), 0)
+            self.assertEqual(schedule_once(self.store, self.delivery, datetime(2026, 11, 15, 11, 30, tzinfo=timezone.utc)), 0)
+            generation.assert_not_called()
+        with self.store.connect() as conn:
+            self.assertEqual(conn.execute("SELECT count(*) FROM delivery_log WHERE task_type='daily_brief'").fetchone()[0], 0)
+        (self.store.path.parent / "PAUSED").unlink()
+        self.assertEqual(schedule_once(self.store, self.delivery, morning), 1)
+
     def test_beijing_eight_am_and_eight_pm_have_independent_recoverable_windows(self):
         self.subscriber()
         before = datetime(2026, 11, 14, 23, 29, tzinfo=timezone.utc)

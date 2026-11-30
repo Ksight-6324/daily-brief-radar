@@ -86,6 +86,32 @@ class WebTest(StoreCase):
         self.assertIn("/confirm#", json.loads(row["payload"])["html"])
         self.assertIn("/unsubscribe#", json.loads(row["payload"])["html"])
 
+    def test_pause_file_closes_signup_but_keeps_confirm_login_and_existing_readers(self):
+        from subscription.store import utcnow
+        self.assertIs(self.client.get("/api/options").json()["paused"], False)
+        pending = self.store.register("pending@example.com", [], utcnow())
+        reader = self.subscriber("paused-reader@example.com")
+        (self.store.path.parent / "PAUSED").touch()
+        self.assertIs(self.client.get("/api/options").json()["paused"], True)
+        response = self.client.post("/api/subscribe", json={"email": "late@example.com", "preferences": [], "consent": True})
+        self.assertEqual(response.status_code, 503)
+        self.assertIn("暂停", response.json()["detail"])
+        with self.store.connect() as conn:
+            self.assertIsNone(conn.execute("SELECT 1 FROM subscribers WHERE email='late@example.com'").fetchone())
+        # Readers who already asked to subscribe can still confirm, sign in and manage their account.
+        self.assertEqual(self.client.post("/api/confirm", json={"token": pending["confirmation_token"]}).status_code, 200)
+        self.assertEqual(self.client.post("/api/login", json={"email": "paused-reader@example.com"}).status_code, 200)
+        self.assertEqual(self.client.get("/api/account", headers=self.headers(reader)).status_code, 200)
+        (self.store.path.parent / "PAUSED").unlink()
+        self.assertEqual(self.client.post("/api/subscribe", json={"email": "late@example.com", "preferences": [], "consent": True}).status_code, 200)
+
+    def test_home_page_carries_the_pause_notice_and_marks_signup_parts(self):
+        page = self.client.get("/").text
+        self.assertIn('id="pause-notice"', page)
+        for marked in ('id="hero-capture" class="hero-capture" aria-label="快速订阅" data-open-only',
+                       'id="subscribe-form" data-open-only', 'class="sticky-cta" href="#subscribe" aria-label="免费订阅，跳到订阅表单" data-open-only'):
+            self.assertIn(marked, page)
+
     def test_confirm_then_manage_preferences_and_unsubscribe(self):
         from subscription.store import utcnow
         account = self.store.register("web@example.com", [], utcnow())

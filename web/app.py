@@ -15,7 +15,7 @@ from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, StrictBool
 
-from subscription.delivery import ACCOUNT_QUERY, Delivery, eligibility, free_access
+from subscription.delivery import ACCOUNT_QUERY, Delivery, brief_paused, eligibility, free_access
 from subscription.feed import build_feed
 from subscription.payments import Alipay
 from subscription.store import PLAN_LABELS, PLANS, SECTIONS, Store, normalize_email, stamp, utcnow
@@ -109,6 +109,8 @@ def create_app(store=None, delivery=None, payment=None):
             "contact": contact(),
             # Paid renewal is offered only when Alipay is configured and reading is not free for everyone.
             "payments": payments_open(),
+            # While the brief is paused the pages show a notice and take no new signups.
+            "paused": brief_paused(store),
         }
 
     def payments_open():
@@ -136,6 +138,8 @@ def create_app(store=None, delivery=None, payment=None):
     def subscribe(values: Signup, request: Request):
         if values.consent is not True:
             raise HTTPException(422, "请主动同意通过邮箱接收每日简报")
+        if brief_paused(store):
+            raise HTTPException(503, "每日简报暂停中，暂不接受新订阅。恢复后欢迎再来。")
         email_hash = hashlib.sha256(values.email.strip().lower().encode()).hexdigest()
         address = request.client.host if request.client else "unknown"
         ip_hash = hashlib.sha256(address.encode()).hexdigest()
@@ -291,18 +295,19 @@ def create_app(store=None, delivery=None, payment=None):
     @app.get("/archive", response_class=HTMLResponse)
     def archive_index(q: str = "", topic: str = "", page: str = "1"):
         # Public and read-only: only issues whose send time has passed, without any reader data.
-        return archive_pages.index_page(archive.issues(), q[:200], topic[:40], archive_pages.page_number(page))
+        return archive_pages.index_page(archive.issues(), q[:200], topic[:40], archive_pages.page_number(page),
+                                        paused=brief_paused(store))
 
     @app.get("/insight", response_class=HTMLResponse)
     def insight_index(page: str = "1"):
-        return archive_pages.insight_page(archive.issues(), archive_pages.page_number(page))
+        return archive_pages.insight_page(archive.issues(), archive_pages.page_number(page), paused=brief_paused(store))
 
     @app.get("/archive/{issue_date}/{edition}", response_class=HTMLResponse)
     def archive_issue(issue_date: str, edition: str):
         found = archive.find(issue_date, edition)
         if found is None:
-            return HTMLResponse(archive_pages.missing_page(), status_code=404)
-        return archive_pages.issue_page(*found)
+            return HTMLResponse(archive_pages.missing_page(paused=brief_paused(store)), status_code=404)
+        return archive_pages.issue_page(*found, paused=brief_paused(store))
 
     @app.get("/")
     @app.get("/confirm")

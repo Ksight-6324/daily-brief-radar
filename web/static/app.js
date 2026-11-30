@@ -35,6 +35,7 @@ function clearToken() {
 }
 
 let manageToken = readToken();
+let briefPaused = false;
 let feedScope = "followed";
 let pollingTimer;
 let qrObjectUrl;
@@ -132,6 +133,11 @@ async function loadOptions() {
     form.querySelector('button[type="submit"]').disabled = false;
     updateTopicCount(form);
   }
+  // While the brief is paused the signup forms give way to a notice; the server refuses signups as well.
+  briefPaused = Boolean(options.paused);
+  byId("pause-notice").hidden = !briefPaused;
+  for (const node of document.querySelectorAll("[data-open-only]")) node.hidden = briefPaused;
+  for (const node of document.querySelectorAll("[data-paused-only]")) node.hidden = !briefPaused;
   // Reading is free and supported by tips. Paid renewal appears only if the server opens payments again.
   byId("renewal").hidden = !options.payments;
   if (!options.payments) return;
@@ -182,6 +188,8 @@ function describeAccount(account) {
   if (!account.confirmed) return "请先在确认邮件中验证邮箱。";
   if (account.status === "unsubscribed")
     return "当前已停止接收。想恢复，请回到首页重新申请并在邮件中确认邮箱。";
+  if (briefPaused)
+    return "每日简报暂停中，暂时不会收到早晚报。你的订阅和偏好都会保留，恢复后照常发送。";
   const next = nextDelivery();
   if (account.delivery_mode === "paid")
     return `订阅有效期至 ${formatExpiry(account.expires_at)}（北京时间）。下一封：${next}。`;
@@ -343,7 +351,12 @@ byId("confirm-button").addEventListener("click", async () => {
     saveToken(manageToken);
     history.replaceState(null, "", "/manage");
     showPanel("management-panel");
-    feedback("management-feedback", "邮箱已确认，每天 08:00 早报、20:00 晚报会送到你的邮箱。");
+    feedback(
+      "management-feedback",
+      briefPaused
+        ? "邮箱已确认。每日简报暂停中，恢复后每天 08:00 早报、20:00 晚报会送到你的邮箱。"
+        : "邮箱已确认，每天 08:00 早报、20:00 晚报会送到你的邮箱。",
+    );
     await loadAccount();
   } catch (error) {
     feedback("confirm-feedback", error.message, true);

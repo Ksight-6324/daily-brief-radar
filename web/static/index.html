@@ -28,6 +28,10 @@
           ><a id="home-link" href="/manage">我的主页</a>
         </nav>
       </header>
+      <p id="pause-notice" class="pause-notice" role="status" hidden>
+        <strong>每日简报暂停中。</strong>早晚报暂时停止发送，也暂不接受新订阅。已订阅的读者不用做任何操作，恢复后会照常收到。<a
+          href="/archive">往期简报</a>可以继续查看。
+      </p>
 
       <main id="main">
         <div id="landing">
@@ -53,7 +57,7 @@
               </div>
               <p class="scroll-hint" aria-hidden="true"><span>向下滚动</span><i></i></p>
             </div>
-          <form id="hero-capture" class="hero-capture" aria-label="快速订阅">
+          <form id="hero-capture" class="hero-capture" aria-label="快速订阅" data-open-only>
             <div class="capture-row">
               <label class="visually-hidden" for="hero-email">邮箱地址</label>
               <input
@@ -262,9 +266,10 @@
 
           <section id="subscribe" class="subscribe-section" aria-labelledby="subscribe-heading">
             <p class="page-no">No.06</p>
-            <h2 id="subscribe-heading" class="page-big"><span>免费订阅。</span></h2>
-            <p class="page-small">不收费，不限量。填写邮箱，选几个主题，也可以都不选。</p>
-            <form id="subscribe-form">
+            <h2 id="subscribe-heading" class="page-big"><span data-open-only>免费订阅。</span><span data-paused-only hidden>暂停订阅。</span></h2>
+            <p class="page-small" data-open-only>不收费，不限量。填写邮箱，选几个主题，也可以都不选。</p>
+            <p class="page-small" data-paused-only hidden>每日简报暂停中，暂不接受新订阅。恢复后欢迎再来，<a href="/archive">往期简报</a>可以继续查看。</p>
+            <form id="subscribe-form" data-open-only>
               <div class="email-field">
                 <label class="field-label" for="email">邮箱地址</label>
                 <input
@@ -316,10 +321,11 @@
             <p class="page-no">No.08</p>
             <h2 id="finale-heading" class="page-big"><span>你的每日简讯，</span><span>选择天天雷达！</span></h2>
             <p class="page-small">每天早 8 点、晚 8 点，三分钟读完这个世界。</p>
-            <a class="button primary cta finale-cta" href="#subscribe">免费订阅</a>
+            <a class="button primary cta finale-cta" href="#subscribe" data-open-only>免费订阅</a>
+            <a class="button primary cta finale-cta" href="/archive" data-paused-only hidden>看往期简报</a>
           </section>
 
-          <a class="sticky-cta" href="#subscribe" aria-label="免费订阅，跳到订阅表单">免费订阅</a>
+          <a class="sticky-cta" href="#subscribe" aria-label="免费订阅，跳到订阅表单" data-open-only>免费订阅</a>
         </div>
 
         <section
@@ -521,7 +527,8 @@
           <div class="foot-links"><a href="/archive">往期简报</a><a href="/insight">一句话洞察</a><a href="/support">打赏</a><a href="/privacy">隐私政策</a><a href="/terms">服务条款</a></div>
         </div>
         <div class="foot-bottom">
-          <p>免费订阅 · 主动确认 · 随时退订</p>
+          <p data-open-only>免费订阅 · 主动确认 · 随时退订</p>
+          <p data-paused-only hidden>每日简报暂停中</p>
           <p>AI 辅助摘要，请以原始来源为准。</p>
         </div>
       </footer>

@@ -107,6 +107,17 @@ h4 {
   width: min(1240px, calc(100% - 80px));
   margin: auto;
 }
+/* Shown on every page of the site while the operator has paused the daily brief. */
+.pause-notice {
+  margin: 0;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 14px;
+  line-height: 1.7;
+}
+.pause-notice strong {
+  margin-right: 6px;
+}
 .site-header {
   display: flex;
   align-items: center;

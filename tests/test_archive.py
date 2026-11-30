@@ -115,3 +115,12 @@ class ArchiveTest(StoreCase):
         html, text = render_issue("2026-11-15", {"ai": card("标题")}, [], "https://brief.example.com", "token", edition="morning")
         self.assertIn('href="https://brief.example.com/archive"', html)
         self.assertIn("往期简报与搜索 https://brief.example.com/archive", text)
+
+    def test_pause_replaces_every_subscribe_link_with_a_notice(self):
+        self.assertNotIn("每日简报暂停中", self.client.get("/archive").text)
+        (self.store.path.parent / "PAUSED").touch()
+        for path in ("/archive", "/archive/2026-11-15/morning", "/insight", "/archive/2026-01-01/morning"):
+            page = self.client.get(path).text
+            self.assertIn("每日简报暂停中", page, path)
+            self.assertNotIn("/#subscribe", page, path)
+            self.assertNotIn("免费订阅", page, path)

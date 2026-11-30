@@ -6,6 +6,7 @@ import sys
 from datetime import timedelta
 from pathlib import Path
 
+from .delivery import brief_paused
 from .store import BEIJING, EDITIONS, edition_for, utcnow
 
 # Content is generated this long before the release time so mail leaves at 08:00 and 20:00, not after generation.
@@ -27,6 +28,9 @@ def ensure_issue(store, issue_date, edition):
 
 
 def schedule_once(store, delivery, now=None):
+    # A paused brief generates and queues nothing, even if a deployment starts the scheduler for a moment.
+    if brief_paused(store):
+        return 0
     now = now or utcnow()
     local = now.astimezone(BEIJING)
     queued = delivery.enqueue_reminders(now)

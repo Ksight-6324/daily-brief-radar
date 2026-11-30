@@ -166,7 +166,7 @@ def issue_summary(issue):
             f'<ul>{titles}</ul><a class="archive-more" href="{escape(issue_path(issue))}">查看本期全部 {total} 条 →</a></section>')
 
 
-def index_page(issues, query="", topic="", page=1):
+def index_page(issues, query="", topic="", page=1, paused=False):
     query = " ".join(query.split())[:MAX_QUERY]
     topic = topic if topic in SECTIONS else ""
     terms = search_terms(query)
@@ -195,13 +195,14 @@ def index_page(issues, query="", topic="", page=1):
         start = (page - 1) * ISSUES_PER_PAGE
         body += [issue_summary(issue) for issue in issues[start:start + ISSUES_PER_PAGE]]
         body.append(pager(page, pages, query, topic))
-    body.append(subscribe_note())
+    body.append(subscribe_note(paused))
     body.append("</article>")
     title = f"搜索“{query}” · 往期简报" if query else (f"{SECTIONS[topic]} · 往期简报" if topic else "往期简报")
-    return layout(title, "Daily Brief Radar 往期简报存档：按日期翻阅每天早晚两期，或按关键词、主题搜索历史新闻。", "".join(body))
+    return layout(title, "Daily Brief Radar 往期简报存档：按日期翻阅每天早晚两期，或按关键词、主题搜索历史新闻。", "".join(body),
+                  paused=paused)
 
 
-def issue_page(issue, newer, older):
+def issue_page(issue, newer, older, paused=False):
     heading = issue_heading(issue)
     neighbours = [f'<a href="{escape(issue_path(newer))}" rel="next">← 较新 · {escape(issue_heading(newer))}</a>' if newer else "<span></span>",
                   f'<a href="{escape(issue_path(older))}" rel="prev">较早 · {escape(issue_heading(older))} →</a>' if older else "<span></span>"]
@@ -211,28 +212,39 @@ def issue_page(issue, newer, older):
             insight_block(issue, heading="本期一句话洞察"),
             *[story_card(story) for story in issue["stories"]],
             f'<nav class="archive-pager" aria-label="相邻期号">{"".join(neighbours)}</nav>',
-            subscribe_note(), "</article>"]
+            subscribe_note(paused), "</article>"]
     titles = "；".join(story["title"] for story in issue["stories"][:PREVIEW_STORIES])
-    return layout(f"{heading} · 往期简报", f"Daily Brief Radar {heading}：{titles}"[:160], "".join(body))
+    return layout(f"{heading} · 往期简报", f"Daily Brief Radar {heading}：{titles}"[:160], "".join(body), paused=paused)
 
 
-def missing_page():
+def missing_page(paused=False):
     body = ('<article class="archive"><p class="panel-context">往期简报</p><h1>没有找到这一期。</h1>'
             '<p class="archive-lead">这一期可能还没发出，或者地址有误。</p>'
             '<p class="account-actions"><a href="/archive">去往期简报</a></p></article>')
-    return layout("没有找到这一期 · 往期简报", "Daily Brief Radar 往期简报", body)
+    return layout("没有找到这一期 · 往期简报", "Daily Brief Radar 往期简报", body, paused=paused)
 
 
-def subscribe_note():
+PAUSE_NOTE = "每日简报暂停发送中，暂不接受新订阅。往期内容可以继续查看。"
+
+
+def subscribe_note(paused=False):
+    if paused:
+        return f'<aside class="archive-subscribe"><p>{PAUSE_NOTE}</p></aside>'
     return ('<aside class="archive-subscribe"><p>想每天早上 8 点、晚上 8 点直接在邮箱里看到？</p>'
             '<a class="button primary" href="/#subscribe">免费订阅</a></aside>')
 
 
-def layout(title, description, body, current="/archive"):
+def pause_banner():
+    return ('<p class="pause-notice" role="status"><strong>每日简报暂停中。</strong>'
+            '早晚报暂时停止发送，也暂不接受新订阅。已订阅的读者不用做任何操作，恢复后会照常收到。</p>')
+
+
+def layout(title, description, body, current="/archive", paused=False):
     marker = ' aria-current="page"'
+    links = (("/archive", "往期"), ("/insight", "一句话洞察"), ("/manage", "我的主页"))
     nav = "".join(
         f'<a href="{href}"{marker if href == current else ""}>{label}</a>'
-        for href, label in (("/#subscribe", "免费订阅"), ("/archive", "往期"), ("/insight", "一句话洞察"), ("/manage", "我的主页")))
+        for href, label in (links if paused else (("/#subscribe", "免费订阅"), *links)))
     return f"""<!doctype html>
 <html lang="zh-CN">
   <head>
@@ -250,7 +262,7 @@ def layout(title, description, body, current="/archive"):
       <header class="site-header">
         <a class="wordmark" href="/" aria-label="Daily Brief Radar 首页"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>DAILY BRIEF RADAR</a>
         <nav aria-label="主导航">{nav}</nav>
-      </header>
+      </header>{pause_banner() if paused else ""}
       <main id="main">{body}</main>
       <footer class="site-footer">
         <div class="foot-top">
@@ -258,7 +270,7 @@ def layout(title, description, body, current="/archive"):
           <div class="foot-links"><a href="/archive">往期简报</a><a href="/insight">一句话洞察</a><a href="/support">打赏</a><a href="/privacy">隐私政策</a><a href="/terms">服务条款</a></div>
         </div>
         <div class="foot-bottom">
-          <p>免费订阅 · 主动确认 · 随时退订</p>
+          <p>{"每日简报暂停中" if paused else "免费订阅 · 主动确认 · 随时退订"}</p>
           <p>AI 辅助摘要，请以原始来源为准。</p>
         </div>
       </footer>
@@ -292,7 +304,7 @@ def insight_block(issue, heading="一句话洞察"):
             '<p class="insight-note">AI 根据本期新闻写出的跨主题联想，只是可能的关联，不构成任何投资或职业建议。</p></aside>')
 
 
-def insight_page(issues, page=1):
+def insight_page(issues, page=1, paused=False):
     with_insight = [issue for issue in issues if issue.get("insight")]
     body = ['<article class="archive">', '<p class="panel-context">一句话洞察</p>',
             '<h1>新闻不缺，缺的是新闻之间的联系。</h1>',
@@ -323,6 +335,6 @@ def insight_page(issues, page=1):
             newer = f'<a href="/insight{"?page=" + str(page - 1) if page > 2 else ""}" rel="prev">← 较新</a>' if page > 1 else "<span></span>"
             later = f'<a href="/insight?page={page + 1}" rel="next">较早 →</a>' if page < pages else "<span></span>"
             body.append(f'<nav class="archive-pager" aria-label="翻页">{newer}<span>第 {page} / {pages} 页</span>{later}</nav>')
-    body += [subscribe_note(), "</article>"]
+    body += [subscribe_note(paused), "</article>"]
     return layout("一句话洞察", "Daily Brief Radar 一句话洞察：AI 把每期简报里不同主题的新闻串成一句话，看见新闻背后的联系。",
-                  "".join(body), current="/insight")
+                  "".join(body), current="/insight", paused=paused)

@@ -3,6 +3,7 @@
 import json
 import os
 from datetime import datetime, timedelta
+from pathlib import Path
 from urllib.parse import urlsplit
 from uuid import uuid4
 
@@ -32,6 +33,13 @@ class ResendClient:
 def free_access():
     """Before payments open, confirmed readers receive every issue without spending trial issues."""
     return os.environ.get("BRIEF_FREE_ACCESS") == "1"
+
+
+def brief_paused(store):
+    """The operator's pause switch: a PAUSED file beside the database stops new issues and new signups.
+
+    It lives on the shared data volume, so the website and the scheduler see it at once without a restart."""
+    return Path(os.environ.get("BRIEF_PAUSE_FILE") or store.path.parent / "PAUSED").is_file()
 
 
 def eligibility(row, now):

@@ -18,6 +18,7 @@ class StoreCase(unittest.TestCase):
         environment.start()
         self.addCleanup(environment.stop)
         os.environ.pop("BRIEF_FREE_ACCESS", None)
+        os.environ.pop("BRIEF_PAUSE_FILE", None)
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.store = Store(Path(self.temp.name) / "brief.db")
