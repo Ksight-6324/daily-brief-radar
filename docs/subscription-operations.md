@@ -263,3 +263,10 @@ docker compose exec -T api python -m subscription.cli tip remove --name 老王
 金额单位为元，最多两位小数；`--channel` 取 `alipay`、`wechat` 或 `other`，默认 `alipay`；`--date` 默认北京时间今天。看起来像真实姓名、手机号或不宜公开的备注，不要原样录入，可改为匿名。读者要求撤榜时按昵称删除全部记录。误付、重复付款和未成年人未经同意的打赏，在 30 天内申请可原路退回，退回后删除对应记录。
 
 `CONTACT_EMAIL` 需要配置，打赏页、隐私政策和服务条款都靠它告诉读者如何撤榜和申请退回。
+
+## 暂停每日简报
+
+- 开关是数据库旁的 `PAUSED` 文件（线上为数据卷内 `/data/PAUSED`，可用 `BRIEF_PAUSE_FILE` 改路径）。文件存在即暂停，删除即恢复，无需重启。
+- 暂停时 scheduler 不生成、不入队任何一期，部署时短暂启动的 scheduler 也不会发出简报。
+- 网站所有页面顶部显示暂停公告，首页订阅表单和“免费订阅”入口隐藏，`/api/subscribe` 返回 503 且不写入数据。往期、洞察、确认、登录、偏好、退订和删除账号照常可用。
+- 线上用 `/opt/brief/brief-sending.sh off|on` 切换，脚本同时维护该文件和 scheduler 的启停。

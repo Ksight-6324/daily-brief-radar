@@ -71,6 +71,6 @@
 - 本机文件、服务器文件和外部账号的完整位置见工作区上一级的 `AGENTS.md`。
 - Compose 项目名固定为 `app`，数据在卷 `app_brief-data`（数据库）和 `app_brief-backups`（备份）中。不得删除、重建或改名，否则会连到空数据库。
 - 线上密钥只在 `/opt/brief/app/.env`，用 `/opt/brief/set-secret.sh 变量名` 写入，不得输出或提交。
-- 状态查看：`/opt/brief/status.sh`。暂停或恢复每日简报：`/opt/brief/brief-sending.sh off|on|status`；暂停只停 scheduler，网站、确认与登录邮件照常，部署后保持暂停。
+- 状态查看：`/opt/brief/status.sh`。暂停或恢复每日简报：`/opt/brief/brief-sending.sh off|on|status`；暂停时数据卷内 `/data/PAUSED` 存在：scheduler 不生成也不入队，网站显示暂停公告并关闭新订阅，确认、登录与往期照常，部署后保持暂停。
 - 每日简报运行时，避开北京时间 07:25–08:10 与 19:25–20:10 部署。
 - GitHub Actions 的 Subscription tests 运行在 `ubuntu-24.04`，包含全套测试和部署配置校验（Compose 与 Caddyfile）。
