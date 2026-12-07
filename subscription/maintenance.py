@@ -8,6 +8,7 @@ from contextlib import closing
 from datetime import datetime, timedelta, timezone
 from uuid import uuid4
 
+from .delivery import brief_paused
 from .store import BEIJING, EDITIONS, edition_for, stamp
 
 BACKUP_NAME = re.compile(r"^brief-(\d{8}-\d{6})\.db(?:\.key)?$")
@@ -132,7 +133,8 @@ def health(store, now, lag=timedelta(minutes=15), backup_dir=None):
         edition = edition_for(now)
         hour, label = EDITIONS[edition]
         release = local.replace(hour=hour, minute=0, second=0, microsecond=0)
-        if local >= release + timedelta(minutes=30):
+        # A paused brief makes no snapshots on purpose; the mail and backup checks above still apply.
+        if not brief_paused(store) and local >= release + timedelta(minutes=30):
             exists = conn.execute("SELECT 1 FROM daily_issue WHERE issue_date=? AND edition=?",
                                   (local.date().isoformat(), edition)).fetchone()
             if not exists:

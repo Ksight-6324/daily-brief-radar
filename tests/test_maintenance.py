@@ -156,6 +156,19 @@ class HealthTest(StoreCase):
         self.assertEqual([level for level, _ in problems], ["error"])
         self.assertIn("早报", problems[0][1])
 
+    def test_a_paused_brief_is_not_reported_for_missing_snapshots_but_mail_checks_still_run(self):
+        (self.store.path.parent / "PAUSED").touch()
+        evening = datetime(2026, 11, 15, 14, 30, tzinfo=timezone.utc)  # 22:30 Beijing, no evening snapshot
+        self.assertEqual(health(self.store, evening), [])
+        account = self.subscriber()
+        old = (evening - timedelta(minutes=40)).isoformat()
+        with self.store.transaction() as conn:
+            conn.execute("""INSERT INTO delivery_log(id,subscriber_id,task_type,business_key,status,payload,idempotency_key,attempts,created_at,next_attempt_at)
+                            VALUES('p',?,'confirmation','p','pending','{}','confirmation/p',0,?,?)""", (account["id"], old, old))
+        problems = health(self.store, evening)
+        self.assertEqual(len(problems), 1)
+        self.assertTrue(problems[0][1].startswith("1 封邮件超过 15 分钟仍未发出"))
+
     def test_stuck_review_failed_and_unmatched_items_are_reported(self):
         account = self.subscriber()
         now = datetime(2026, 11, 15, 0, 10, tzinfo=timezone.utc)

@@ -267,6 +267,6 @@ docker compose exec -T api python -m subscription.cli tip remove --name 老王
 ## 暂停每日简报
 
 - 开关是数据库旁的 `PAUSED` 文件（线上为数据卷内 `/data/PAUSED`，可用 `BRIEF_PAUSE_FILE` 改路径）。文件存在即暂停，删除即恢复，无需重启。
-- 暂停时 scheduler 不生成、不入队任何一期，部署时短暂启动的 scheduler 也不会发出简报。
+- 暂停时 scheduler 不生成、不入队任何一期，部署时短暂启动的 scheduler 也不会发出简报。自检不再报告缺少当期快照，邮件队列与备份检查照常。
 - 网站所有页面顶部显示暂停公告，首页订阅表单和“免费订阅”入口隐藏，`/api/subscribe` 返回 503 且不写入数据。往期、洞察、确认、登录、偏好、退订和删除账号照常可用。
 - 线上用 `/opt/brief/brief-sending.sh off|on` 切换，脚本同时维护该文件和 scheduler 的启停。
