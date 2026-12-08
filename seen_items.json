@@ -1,306 +1,6 @@
 {
  "items": [
   {
-   "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-   "title": "Tidal下月起禁止并下架数百万AI生成曲目",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-   "title": "Meta把Muse AI助手直接接入Instagram私信",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html",
-   "title": "英伟达CEO黄仁勋向员工表示公司无需继任计划",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html",
-   "title": "Anthropic股价跌破83美元IPO发行价，盘中跌8%",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/11/24/best-buy-bby-q3-2027-earnings.html",
-   "title": "百思买第三财季同店销售增长6.1%，创五年最高",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/china-business/article/3375663/xiaomi-profits-plunge-57-ev-and-smartphone-headwinds-bite",
-   "title": "小米第三季度经调整净利润下降57%，汽车与手机业务承压",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.chinanews.com.cn/cj/2026/11-24/10737255.shtml",
-   "title": "我国牵头推动全球首个生成式人工智能治理国际标准提案",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Refuses-to-Accept-OPEC-Assessment-of-its-Production-Capacity.html",
-   "title": "伊拉克拒绝接受OPEC+对其产能的评估",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html",
-   "title": "伊朗称三艘油轮在霍尔木兹海峡触雷，美国扩大制裁",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://oilprice.com/Energy/Natural-Gas/Europes-Gas-Prices-Jumped-163-in-A-Year.html",
-   "title": "欧洲天然气价格一年内上涨163%",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.mining.com/silver-miners-struggle-to-close-persistent-supply-gap/",
-   "title": "白银矿业难以填补持续供应缺口",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.investing.com/analysis/gold-near-3500-can-key-support-hold-as-coppers-downtrend-deepens-200692245",
-   "title": "黄金逼近3500美元，铜下行加深",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.dw.com/en/european-court-states-can-turn-back-migrants-in-some-cases/a-80038352?maca=en-rss-en-all-1573-rdf",
-   "title": "欧洲人权法院裁定成员国在特定情况下可遣返移民",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/11/24/putin-says-kyiv-hit-russian-oil-plants-despite-trump-plea-vows-retaliation?traffic_source=rss",
-   "title": "普京称乌克兰袭击俄炼油厂后报复不可避免",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.chinanews.com.cn/gn/2026/11-24/10737270.shtml",
-   "title": "国务院台办与中国进出口银行签署合作协议",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.defensenews.com/naval/2026/11/24/a-new-competition-space-us-coast-guard-takes-icebreaker-on-maiden-voyage-to-the-arctic/",
-   "title": "美国海岸警卫队新破冰船完成五个月北极首航测试",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.twz.com/air/turkish-kizilelma-fighter-drone-declared-operational",
-   "title": "土耳其Kizilelma战斗无人机宣布服役",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://archaeology.org/news/2026/11/24/tunnels-underneath-hagia-sophia-excavated/",
-   "title": "圣索菲亚大教堂地下隧道完成发掘",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://archaeology.org/news/2026/11/24/bison-jump-site-identified-in-texas/",
-   "title": "得克萨斯州发现野牛跳崖遗址",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://pitchfork.com/story/u2-plot-north-american-stadium-tour/",
-   "title": "U2宣布2027年北美体育场巡演",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://pitchfork.com/story/wilco-expand-2027-tour-with-us-dates/",
-   "title": "Wilco扩展2027巡演新增美国场次",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://consequence.net/2026/11/mastodon-spring-2027-eu-uk-tour/",
-   "title": "Mastodon宣布2027春季英国欧洲巡演",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://thequietus.com/news/supersonic-reveals-first-acts-playing-2027-lineup/",
-   "title": "Supersonic音乐节公布2027首批阵容",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://consequence.net/2026/11/noah-kahan-live-album-live-from-the-great-divide/",
-   "title": "Noah Kahan宣布现场专辑《Live From the Great Divide》",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.dezeen.com/2026/11/24/studio-gang-wisconsin-womens-leadership-center/",
-   "title": "Studio Gang完成威斯康星州女性领导力校园",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.wallpaper.com/architecture/public-buildings/kanal-brussels-opens-belgium",
-   "title": "Kanal博物馆在布鲁塞尔开放，号称欧洲最大博物馆开发项目",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://news.artnet.com/market/work-of-the-week-max-oppenheimer-auction-record-2841289",
-   "title": "失而复得的马克斯·奥本海默画作以创纪录391万美元成交",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.artnews.com/art-news/news/iraq-museums-reopen-national-museum-1234807536/",
-   "title": "伊拉克多家博物馆重新向公众开放",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://pitchfork.com/reviews/albums/emma-ogier-fly-1111/",
-   "title": "Emma Ogier首张专辑《Fly 1111》获Pitchfork评论",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://pitchfork.com/reviews/albums/font-american-bully-xl/",
-   "title": "Font《American Bully XL》获Pitchfork评论",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://variety.com/2026/film/news/james-marsden-cyclops-leader-x-men-avengers-doomsday-1236957270/",
-   "title": "《复仇者联盟：末日》预告片引发热议，镭射眼成焦点",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://variety.com/2026/film/news/netflix-closes-380-million-radford-studio-center-1236957311/",
-   "title": "Netflix以3.8亿美元收购Radford工作室",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.slashfilm.com/2326965/marvel-avengers-doomsday-box-office-preview/",
-   "title": "《复仇者联盟：末日》或创影史最高开画周末票房",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.qbitai.com/2026/11/512354.html",
-   "title": "文心5.5 Flash Preview正式开源，采用Apache 2.0协议",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHBNOVY5RDc1NmxUUjNnZkNhLWROQkhUOFZpVmQ0SEI0UG9aSUpTTjhpV3EydTNkdW8xYm1KOWF6OXg2Z3BMaUJCWTE3WnFCM0hCZGNuQ3ZKUklsYUROVWQzdExOamNKVlJLRTgwYWpoYVdOUjlDY0pxTmxZajlvckJ4cHc0TG1hbW1ZUkszaDZ2M2Rvd3RqTWRFaVRENXVWT0pr?oc=5",
-   "title": "Anthropic上市首日股价跌破83美元发行价，市值蒸发近2000亿美元",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://bigthink.com/series/conversations/why-neutrality-is-worth-chasing-even-if-no-one-gets-there/",
-   "title": "为什么中立值得追求，即使没人能做到",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://bigthink.com/the-learning-curve/niksen/",
-   "title": "用\"niksen\"荷兰式什么都不做来缓解生产力过载",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://phys.org/news/2026-11-copper-aluminum-oxide-components-smart.html",
-   "title": "氧化铜铝可将智能眼镜控光组件厚度缩减至1/120",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://phys.org/news/2026-11-theoretical-sustained-entanglement-diamond-qubits.html",
-   "title": "新理论模型让金刚石量子比特在更远距离保持纠缠",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://phys.org/news/2026-11-ultracold-atoms-reveal-view-bound.html",
-   "title": "超冷原子首次直接观测分形子系统中束缚对运动",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://phys.org/news/2026-11-visible-powers-catalyst-carbon-dioxide.html",
-   "title": "可见光驱动新型催化剂将二氧化碳转化为工业原料",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://phys.org/news/2026-11-enables-highly-sensitive-hydrogen.html",
-   "title": "新系统实现痕量氢气高灵敏检测",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/?utm_campaign=rss",
-   "title": "赛诺菲410亿美元收购Insmed",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
-   "title": "FDA批准BridgeBio首款肢带型肌营养不良药物",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/?utm_campaign=rss",
-   "title": "罗氏乳腺癌口服药一周内获FDA第二项批准",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://endpoints.news/kymeras-historical-1-75b-offering-diamedicas-fetal-growth-restriction-data/",
-   "title": "Kymera湿疹口服药中期试验达到目标并完成17.5亿美元增发",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://endpoints.news/drug-labels-must-flag-accelerated-approval-to-patients-fda-says/",
-   "title": "FDA要求加速审批药物在标签上向患者标注审批路径",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://greatergood.berkeley.edu/article/item/when_your_doctor_prescribes_a_visit_to_an_art_gallery",
-   "title": "医生把逛美术馆写进处方",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.sciencedaily.com/releases/2026/11/261123005352.htm",
-   "title": "科学家发现抗抑郁药难治的新抑郁亚型",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.sciencedaily.com/releases/2026/11/261121221134.htm",
-   "title": "老年人抑郁可能是阿尔茨海默病早期信号",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://psyche.co/ideas/feeling-at-home-in-a-new-country-makes-you-a-stranger-in-the-old",
-   "title": "在新国家安顿下来，却对旧地方变得陌生",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaRXZQVm9zN2F2VU9CTGJ4Yy1WN21hZEw0cUhwN21kVVFBRXFBaUUxYXpaR0ZNM0doQ3p5eGxwRDFzeGVsaEJEMk5SOGtUUUd1YkkyMFJKWW0?oc=5",
-   "title": "小米汽车加速国际业务部招聘，明年中在海外销售汽车",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQclhqMjFBRmVfLTBTWG93TlZqTTQ0RE9vQUxBMG10cnU2ZTd2ZFBzVlJUMWxQUGxMSXpNNk92WUFUYVV4bzVXZ3RhS3dCdzNhVTY2SUdyOGw0TFE4OFlyeGVpQ3oxR3diWWFDMEdvRzBDUE1jd29kNjZfSHVNOW11akc1TldDUF9SUm5sbGRaa1BiVlBOUjJQTDZNblNqLU5vZnFJUnc3SS1rZXhhQ0Jnd0ctRnNNQ2NydDk1VEctenp6Z3RCNFZGY1ZINWp2czNzTUZBcTNTN3VXUWl4SFV2TTJmZUhabVVKTXdYRnBmS1pQVy1LNGJF0gH8AUFVX3lxTFAwbnhhMnZuYzY0SE9GSVdBc21pLVUwT1lUaEJ4M3JIUHV2TWRuYjBpZkpudThvbDJlY1dRRXU3dmpVXzVaNDNhS04wM2tGcU00YW5LYTE2eHlhT1diOEVTa1k2d29DSkg1cTlBeFlDUjFvZnA4R3NRYm1aYTZkZkk5Z19pV1dTd0F5QTBhWlg2LUF0engyVGp2TVNOX0tCdll2M2lMWnlndGZwU1U2Q2c2ZEZValFBbVlxWnRtRFZVX0h6cGNsRTQ1N0RqMFhMdmZlTnVGU3BSTzNiY2I5ZVh6WU9BX0YzdXl2ZG5ZVEVPdEVBdGRySDR0SVJWVQ?oc=5",
-   "title": "谷歌回应印度\"大裁员\"报道，称上周谷歌云进行了调整",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ2s5eC1xX1E2SzVoNVdURXVzSkRDXzVRZG9oWkdLS3JURXlxZllWQS1DNGFIckEtMTlRQXBEV2h6UC1oZTVEV2dlSUl0MkZSTWRrdTlrZ2JKeHA3eDl0NmIwZldNVXRsVm1uZUlnVTlScXdxM2NuVHhfY3pBczloMzhicTAyNi1HSUttVVRKV0JzVlM1b3Ziem05ejYtbGE2aWhQdEpWN085Tkp3QnBhQzgyTTZGeXl0RlljMkhUU1FudGFmM3JYZzcwek40ZC1fbkliVmlRbjBtVEo2Rzh3RUlGU2EwanVpZnV0T2NNYkY2MGlsMWhjVlZIOGo?oc=5",
-   "title": "2026科技业裁员追踪：迪士尼、英特尔、亚马逊、微软、苹果、Meta等公司岗位流失汇总",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.youtube.com/shorts/Bq6JLQkUaok",
-   "title": "誰能告訴我為什麼",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=NilYp8a-IGk",
-   "title": "勳妃回宮，獨樂樂不如眾樂樂，眾樂樂不如黃樂樂｜麓安說261124—2",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://zh.wikipedia.org/wiki/1354%E5%B9%B4",
-   "title": "元朝临阵换帅失高邮",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://zh.wikipedia.org/wiki/1642%E5%B9%B4",
-   "title": "塔斯曼发现塔斯马尼亚",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4",
-   "title": "泰雷津集中营设立",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
-   "url": "https://zh.wikipedia.org/wiki/%E8%A3%85%E9%A5%B0%E9%A3%8E%E8%89%BA%E6%9C%AF",
-   "title": "装饰艺术",
-   "ts": "2026-11-24T21:59:35.587823+01:00"
-  },
-  {
    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
    "title": "GPT-6展现内在蛋白质设计能力",
    "ts": "2026-11-25T04:39:09.452115+01:00"
@@ -7289,6 +6989,311 @@
    "url": "https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%95%98%E5%88%A9%E4%BA%9E%E5%8F%8D%E5%B0%8D%E6%B4%BE%E6%94%BB%E5%8B%A2",
    "title": "叙利亚阿萨德政权垮台",
    "ts": "2026-12-08T07:50:25.651443+01:00"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "title": "谷歌发布Nano Banana 3图像模型，支持图层与自定义风格",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "title": "Anthropic禁止用Claude研究加密漏洞，引发学界争议",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+   "title": "Lululemon宣布退出鞋类业务并裁员，同时下调全年业绩指引",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+   "title": "标普正审查英伟达AA信用评级，CEO相关治理审查拖累债券表现",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/companies/article/3377317/hong-kongs-mid-sized-developers-have-weathered-worst-slump-fec-says",
+   "title": "香港中型开发商称已度过最差时期",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+   "title": "美国10月贸易逆差扩大，AI芯片进口激增抵消特朗普关税效果",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+   "title": "霍尔木兹海峡LNG油轮遇袭，美方称不寻求对伊大规模作战",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.rigzone.com/news/wire/china_rebuilds_oil_stocks-08-dec-2026-185264-article/?rss=true",
+   "title": "中国11月原油进口超5000万吨，持续补充库存",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Eases-Chinese-Tanker-Ban-as-Shipping-Costs-Soar.html",
+   "title": "沙特下调1月对亚洲所有原油售价",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.investing.com/analysis/golds-cpiday-gains-offer-little-assurance-of-a-lasting-recovery-200693154",
+   "title": "金价在CPI公布日上涨但难言持续复苏",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.mining.com/gold-fields-drops-26b-bid-for-australias-top-gold-miner/",
+   "title": "金田放弃260亿美元收购澳洲最大金矿商",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "title": "德国极右翼政党首次在州一级执政",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+   "title": "以色列反对派与关键政党达成组阁协议",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745216.shtml",
+   "title": "中国自主研制民用搜救机预计年内完成适航批准",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.twz.com/air/chinas-shahed-like-drones-point-to-a-potentially-alarming-new-scale-of-aerial-warfare",
+   "title": "中国两款仿“沙赫德”攻击无人机曝光，目标年产十万架",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch/",
+   "title": "德国重建陆军防空兵种，解散14年后恢复编制",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://archaeology.org/news/2026/12/08/germany-repatriates-paleolithic-artifacts-to-greece/",
+   "title": "德国向希腊归还八千余件旧石器时代文物",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://archaeology.org/news/2026/12/08/laser-scans-offer-new-look-at-roman-colosseum-inscription/",
+   "title": "激光扫描重新解读罗马斗兽场铭文",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.rollingstone.com/music/music-news/beck-2027-tour-dates-ride-lonesome-1235672220/",
+   "title": "Beck 2027年北美巡演新增四月和五月场次",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://consequence.net/2026/12/madness-2027-north-american-tour/",
+   "title": "Madness宣布2027年北美巡演",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://consequence.net/2026/12/the-hu-apocalyptica-spring-2027-north-american-tour/",
+   "title": "The HU与Apocalyptica宣布2027春季北美联合巡演",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.nme.com/news/music/trnsmt-festival-announces-that-it-will-not-return-3978118",
+   "title": "TRNSMT音乐节宣布不再举办",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.nme.com/news/music/watch-tv-on-the-radio-farewell-music-hall-williamsburg-final-gig-new-york-3978099",
+   "title": "TV on the Radio告别威廉斯堡音乐厅最后演出",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.dezeen.com/2026/12/08/shigeru-bans-building-better-world/",
+   "title": "Shigeru Ban在蓬皮杜梅斯中心举办个人回顾展，梳理40年职业生涯",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.designboom.com/architecture/limestone-facades-3xn-gxn-congress-center-nimes-france-chabanne/",
+   "title": "3XN GXN在法国尼姆设计的大会中心用曲面石灰岩外墙融入老城",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.artnews.com/art-news/news/intact-royal-tombs-discovery-guatemala-cremation-pit-1234809852/",
+   "title": "危地马拉1500年前皇家墓葬与火葬坑发现，或揭示玛雅遭“敌对接管”",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.artnews.com/art-news/news/south-africaa-president-cyril-ramaphosa-pledges-repatriate-artifacts-colonial-past-1234809960/",
+   "title": "南非总统承诺归还殖民时期掠夺的文物与遗骸",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://stereogum.com/2531741/phishs-page-mcconnell-announces-new-solo-album-dirty-keys-feat-iggy-pop-on-two-tracks/music/",
+   "title": "Page McConnell宣布个人新专辑《Dirty Keys》，Iggy Pop参与两首歌曲",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.nme.com/news/music/christine-the-queens-airs-new-material-at-intimate-london-return-3978126",
+   "title": "Christine & The Queens在伦敦小型演出中首演新专辑素材",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.slashfilm.com/2339866/avengers-doomsday-steve-rogers-best-friends-identity-crisis/",
+   "title": "《复仇者联盟：末日》导演谈史蒂夫·罗杰斯回归让巴基和山姆陷入身份危机",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://variety.com/2026/film/news/jordan-peele-new-movie-summer-2027-filming-female-leads-1236969187/",
+   "title": "乔丹·皮尔新片定档2027年夏季开拍，聚焦三位女性主角",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://variety.com/2026/12/only-murders-in-the-building-season-6-release-schedule-1237244531/",
+   "title": "《黑白大厨》第三季改为餐厅团队赛，定档1月5日Netflix首播",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "title": "Google发布Nano Banana 3图像模型，搜索内可直接创建编辑图片",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
+   "title": "Anthropic禁止Claude用于破解加密技术",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "title": "OpenAI与Perplexity合作，Codex和Daybreak支撑AI搜索开发",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://lifehacker.com/tech/10-google-calendar-tips-to-manage-your-schedule?utm_medium=RSS",
+   "title": "10个Google日历使用技巧，不用换新应用也能管好日程",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://calnewport.com/the-anthropic-ipo-concerns-me/",
+   "title": "The Anthropic IPO Concerns Me",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+   "title": "MIT物理学家将宏观物体推向量子边界",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://physicsworld.com/a/nasa-releases-dazzling-first-images-from-the-nancy-grace-roman-telescope/",
+   "title": "NASA公布南希·格雷斯·罗曼望远镜首批图像",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://physicsworld.com/a/when-more-qubits-mean-fewer-errors/",
+   "title": "更多量子比特反而错误更少",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://phys.org/news/2026-12-uv-iron-common-alkenes-blocks.html",
+   "title": "UV光和铁催化将常见烯烃转化为新分子砌块",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+   "title": "氢气和钯纳米颗粒可摧毁“永久化学品”PFAS",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
+   "title": "礼来三靶点减重药头对头试验胜过替尔泊肽",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://endpoints.news/immunics-shares-plummet-on-ms-drug-failure-georgiamunes-95m-raise/",
+   "title": "Immunic多发性硬化药物两项关键试验失败股价暴跌",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://endpoints.news/vivace-raises-140m-to-fund-late-stage-trials-of-mesothelioma-drug/",
+   "title": "Vivace融资1.4亿美元推进间皮瘤药物后期试验",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
+   "title": "FDA要求Cogent罕见病药物增加肝毒性监测后才可批准",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.genengnews.com/topics/translational-medicine/lab-grown-pericytes-restore-blood-brain-barrier-in-mice-offering-hope-for-alzheimers-treatment/",
+   "title": "实验室培养周细胞修复小鼠血脑屏障为阿尔茨海默病提供思路",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_hope_in_schools_when_society_is_in_crisis",
+   "title": "如何在危机社会中培养学生的希望感",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+   "title": "你的白日梦比你想象的更离奇",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+   "title": "大脑有个隐藏过滤器决定哪些记忆留下",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://tricycle.org/article/bodhi-tree-buddhism/",
+   "title": "菩提树为何被视为佛陀的活的象征",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uSkk3SUdGeDgyaEhMTXhrMV8xQXJ2a0dOVXRyenhYb082Rm52YWozZjlad0h1VnBVU09tc1pXWFMxMUhEVXNRTTg1ZUs?oc=5",
+   "title": "华为校招职级薪资区间网传引热议",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yd1VTLWNqVFRUZ2JvUGJwbXRnUHJkd1kwSnBrazBOcjBxSXlLZXdLZ0tBSnF2R0lMSC1vZ0lwVC0tS3pFUTM3UWR5UEtpVTgxM2RBQk5uRl84SVRiNUxYajdFam8zd3AzeGFR?oc=5",
+   "title": "2026科技行业裁员追踪：亚马逊英特尔迪士尼微软苹果Meta等累计超15万人",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OUmZ6ODFNT1VwYmhWWVBSX3FGWnpUUFNRX2h6akZjNl84WkRZLTBHNURUei1IY2MyX1JibnR5Q0JxNmE3Q214MUJqOWJjeEZYLVpNSjJybHpPalZSaDJqUUlGYTVYd3Y0ZGNZSXp6Q1Q?oc=5",
+   "title": "微软向6万名员工提供离职补偿方案，配合AI转型",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/Bq6JLQkUaok",
+   "title": "誰能告訴我為什麼",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rtDPxn1_73M",
+   "title": "學會拒絕女人能夠讓一個男人快速成長，同時讓女人抓狂",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=QkMXRlv2K5o",
+   "title": "為何好人總沒好報？努力為何得不到回報？天地不仁以萬物為芻狗｜麓安說261208",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/1963%E5%B9%B4",
+   "title": "美日安全条约签订",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4",
+   "title": "日军入侵英属香港",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/1974%E5%B9%B4",
+   "title": "希腊公投废除君主制",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%B0%B4%E7%94%BB",
+   "title": "中国山水画",
+   "ts": "2026-12-08T23:12:49.171941+01:00"
   }
  ]
 }
